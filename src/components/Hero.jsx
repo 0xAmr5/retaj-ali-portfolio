@@ -1,5 +1,4 @@
 import React from "react";
-import MonogramLogo from "./MonogramLogo";
 
 const Hero = ({ content, setActivePage }) => {
   const {
@@ -68,8 +67,24 @@ const Hero = ({ content, setActivePage }) => {
               </div>
             </div>
 
-            <div className="lg:col-span-4 max-w-[260px] sm:max-w-xs mx-auto w-full lg:max-w-none">
-              <MonogramLogo />
+            <div className="lg:col-span-4 max-w-[270px] sm:max-w-[310px] mx-auto w-full lg:max-w-none">
+              <div className="relative p-2.5 rounded-3xl bg-[var(--bg-card)] border-2 border-[var(--accent-primary)]/20 shadow-md">
+                <div className="overflow-hidden rounded-2xl bg-white aspect-[4/5]">
+                  <img
+                    src="/retaj-photo.jpeg"
+                    alt={personalInfo.name}
+                    className="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div className="mt-2.5 px-2 py-1.5 rounded-xl bg-[var(--accent-primary)] text-white text-center">
+                  <div className="font-display text-sm font-extrabold tracking-wide">
+                    {personalInfo.name}
+                  </div>
+                  <div className="text-[10px] uppercase tracking-[0.16em] text-blue-200 font-semibold">
+                    Media Buyer • Performance Specialist
+                  </div>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -77,7 +92,7 @@ const Hero = ({ content, setActivePage }) => {
             {overviewCards.map((card, idx) => (
               <div
                 key={idx}
-                className="p-3.5 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-color)] min-w-0"
+                className="p-3.5 sm:p-5 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-color)] min-w-0 shadow-2xs"
               >
                 <div className="font-display text-lg sm:text-3xl font-extrabold text-[var(--accent-primary)]">
                   {card.value}
@@ -94,7 +109,7 @@ const Hero = ({ content, setActivePage }) => {
         </div>
       </section>
 
-      <section className="py-8 sm:py-14 border-b border-[var(--border-color)] bg-[var(--bg-subtle)]/35">
+      <section className="py-8 sm:py-14 border-b border-[var(--border-color)] bg-[var(--bg-subtle)]/50">
         <div className="max-w-6xl mx-auto px-3.5 sm:px-6">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-4 sm:gap-8">
             <div className="p-4 sm:p-8 rounded-2xl sm:rounded-3xl bg-[var(--bg-card)] border border-[var(--border-color)]">
@@ -105,7 +120,7 @@ const Hero = ({ content, setActivePage }) => {
                 {skills.map((skill, idx) => (
                   <span
                     key={idx}
-                    className="px-2.5 py-1.5 sm:px-3.5 sm:py-2 rounded-lg sm:rounded-xl bg-[var(--bg-main)] border border-[var(--border-color)] text-[11px] sm:text-xs font-semibold text-[var(--text-primary)] leading-snug"
+                    className="px-2.5 py-1.5 sm:px-3.5 sm:py-2 rounded-lg sm:rounded-xl bg-[var(--bg-subtle)] border border-[var(--border-color)] text-[11px] sm:text-xs font-semibold text-[var(--text-primary)] leading-snug"
                   >
                     {skill}
                   </span>
@@ -121,7 +136,7 @@ const Hero = ({ content, setActivePage }) => {
                 {courses.map((course, idx) => (
                   <li
                     key={idx}
-                    className="p-2.5 sm:p-3.5 rounded-xl bg-[var(--bg-main)] border border-[var(--border-color)] text-[11px] sm:text-sm font-medium text-[var(--text-primary)] flex items-center justify-between gap-2"
+                    className="p-2.5 sm:p-3.5 rounded-xl bg-[var(--bg-subtle)] border border-[var(--border-color)] text-[11px] sm:text-sm font-medium text-[var(--text-primary)] flex items-center justify-between gap-2"
                   >
                     <span className="leading-snug">{course}</span>
                     <span className="text-[var(--accent-primary)] font-bold shrink-0">✓</span>

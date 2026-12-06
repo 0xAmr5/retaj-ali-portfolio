@@ -1,29 +1,29 @@
 @import "tailwindcss";
 
 :root {
-  --bg-main: #F7F6F2;
+  --bg-main: #FFFFFF;
   --bg-card: #FFFFFF;
-  --bg-subtle: #EFECE6;
-  --border-color: #E2DDD5;
-  --text-primary: #1C1917;
-  --text-secondary: #57534E;
-  --accent-primary: #2D5A4C;
-  --accent-hover: #214439;
-  --accent-soft: #E8F0ED;
-  --accent-warm: #8C6D53;
+  --bg-subtle: #F4F7FB;
+  --border-color: #DCE4F0;
+  --text-primary: #0B1B32;
+  --text-secondary: #475569;
+  --accent-primary: #0F294A;
+  --accent-hover: #1A3F6E;
+  --accent-soft: #EBF1F8;
+  --accent-warm: #25548A;
 }
 
 .dark {
-  --bg-main: #121110;
-  --bg-card: #1B1918;
-  --bg-subtle: #24211F;
-  --border-color: #2E2A27;
-  --text-primary: #F5F5F4;
-  --text-secondary: #A8A29E;
-  --accent-primary: #52947E;
-  --accent-hover: #67AD96;
-  --accent-soft: #1C2B26;
-  --accent-warm: #C7A98E;
+  --bg-main: #0F131A;
+  --bg-card: #161C26;
+  --bg-subtle: #1D2432;
+  --border-color: #263042;
+  --text-primary: #E2E8F0;
+  --text-secondary: #94A3B8;
+  --accent-primary: #3B5F8A;
+  --accent-hover: #4A73A3;
+  --accent-soft: #1B2738;
+  --accent-warm: #8BA8CC;
 }
 
 @layer base {
